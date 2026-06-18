@@ -1,0 +1,1 @@
+from .knowledge_graph import knowledge_graph_page
